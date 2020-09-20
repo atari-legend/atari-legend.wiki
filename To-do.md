@@ -10,6 +10,7 @@ This page lists everything that remains to be done on the prototype to match the
   - [ ] Games
     - [ ] Carousels: Thumbnails display
     - [ ] Links to statistics tile in the game search page
+    - [ ] Search: A to Z index
     - [ ] Search: Display boxscan icon on results, if the game has a release with boxscans (Boxscans have been moved from game to release)
     - [ ] Search: Auto-suggest on some fields
     - [ ] Search: Toggle between a text input and a drop-down for Publisher, Developer, Release Year, Genre
