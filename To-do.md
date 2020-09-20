@@ -1,0 +1,51 @@
+# To do
+
+This page lists everything that remains to be done on the prototype to match the current site functionality. It does not include future improvements and ideas, it only focuses on replicating what already exists.
+
+- [ ] Sections
+  - [ ] Nav
+    - [ ] Proper header, with animated sprites
+    - [ ] Menu style to mimic current site
+  - [ ] Games
+    - [ ] Links to statistics tile in the game search page
+    - [ ] Search: Display boxscan icon on results, if the game has a release with boxscans (Boxscans have been moved from game to release)
+    - [ ] Search: Auto-suggest on some fields
+    - [ ] Search: Toggle between a text input and a drop-down for Publisher, Developer, Release Year, Genre
+    - [ ] Search: Export mode
+    - [ ] Detail page: inline bio / description for companies and individuals
+    - [ ] Detail page: Provide links on companies / individuals / genre / ... to trigger a search with that constraint
+  - [ ] Review
+    - [ ] Submit: Preview
+    - [ ] Submit: Authentication guard (user must be authenticated to access that page)
+  - [ ] Main navbar search
+    - [ ] Auto-suggest
+  - [ ] Links
+    - [ ] Image cropping for website screenshots (including on the hot links card)
+    - [ ] Artisan task to check active/inactive websites
+  - [ ] About
+    - [ ] Animations
+    - [ ] Responsiveness
+  - [ ] Comments
+    - [ ] Ajax editing / deletion
+  - [ ] Links to CPANEL
+- [ ] Lightboxes for images
+- [ ] RSS feeds
+- [ ] Sitemaps
+- [ ] BBCode JS editor with buttons
+- [ ] Migrate URLs in BBCode content (For example `[url=www.atarilegend/...]` for example in news texts)
+- [ ] Mouseover effect on images to display game name (e.g. screenstar) / interviewee name, etc.
+- [ ] HTML meta tags
+  - [ ] Social media
+  - [ ] Schema.org
+  - [ ] Title & Description
+  - [ ] Installation as IOS / Android app.
+- [ ] Authentication
+  - [ ] "Remember me" support
+  - [ ] Account email verification
+  - [ ] Password reset
+- [ ] Production build
+  - [ ] Route caching
+- [ ] Laravel to investigate
+  - [ ] Model attribute casting
+  - [ ] Use small Vue.js components for Ajax features?
+  
