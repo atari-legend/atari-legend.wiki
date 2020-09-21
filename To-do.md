@@ -5,7 +5,8 @@ This page lists everything that remains to be done on the prototype to match the
 - [ ] Sections
   - [ ] Responsiveness on all sections (except the home page which is already done)
   - [ ] Nav
-    - [ ] Proper header, with animated sprites
+    - [x] Header with banner / logos
+    - [ ] Header: animated sprites
     - [ ] Menu style to mimic current site
   - [ ] Games
     - [ ] Carousels: Thumbnails display
