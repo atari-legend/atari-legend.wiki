@@ -43,6 +43,7 @@ This page lists everything that remains to be done on the prototype to match the
   - [ ] Schema.org
   - [ ] Title & Description
   - [ ] Installation as IOS / Android app.
+  - [ ] Google Analytics
 - [ ] Authentication
   - [ ] "Remember me" support
   - [ ] Account email verification
