@@ -51,6 +51,7 @@ This page lists everything that remains to be done on the prototype to match the
 - [ ] Production build
   - [ ] Route caching
 - [ ] Laravel to investigate
+  - [ ] Upgrade to Laravel 8.x
   - [ ] Model attribute casting
   - [ ] Use small Vue.js components for Ajax features?
   
