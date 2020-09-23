@@ -24,7 +24,7 @@ This page lists everything that remains to be done on the prototype to match the
   - [ ] Main navbar search
     - [ ] Auto-suggest
   - [ ] Links
-    - [ ] Image cropping for website screenshots (including on the hot links card)
+    - [x] Image cropping for website screenshots (including on the hot links card)
     - [ ] Artisan task to check active/inactive websites
   - [ ] About
     - [ ] Animations
