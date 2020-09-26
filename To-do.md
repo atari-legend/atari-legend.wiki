@@ -16,7 +16,7 @@ This page lists everything that remains to be done on the prototype to match the
     - [ ] Search: Auto-suggest on some fields
     - [ ] Search: Toggle between a text input and a drop-down for Publisher, Developer, Release Year, Genre
     - [ ] Search: Export mode
-    - [ ] Detail page: inline bio / description for companies and individuals
+    - [x] Detail page: inline bio / description for companies and individuals
     - [ ] Detail page: Provide links on companies / individuals / genre / ... to trigger a search with that constraint
       - [ ] Also provide similar link on the Screenstar card date
   - [ ] Review
