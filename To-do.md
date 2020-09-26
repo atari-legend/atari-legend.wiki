@@ -17,8 +17,8 @@ This page lists everything that remains to be done on the prototype to match the
     - [ ] Search: Toggle between a text input and a drop-down for Publisher, Developer, Release Year, Genre
     - [ ] Search: Export mode
     - [x] Detail page: inline bio / description for companies and individuals
-    - [ ] Detail page: Provide links on companies / individuals / genre / ... to trigger a search with that constraint
-      - [ ] Also provide similar link on the Screenstar card date
+    - [x] Detail page: Provide links on companies / individuals / genre / ... to trigger a search with that constraint
+      - [x] Also provide similar link on the Screenstar card date
   - [ ] Review
     - [ ] Submit: Preview
     - [ ] Submit: Authentication guard (user must be authenticated to access that page)
