@@ -42,7 +42,8 @@ This page lists everything that remains to be done on the prototype to match the
 - [ ] HTML meta tags
   - [x] Social media
   - [x] Schema.org
-  - [ ] Title & Description
+  - [x] Page title
+  - [ ] Page description (esp. game page)
   - [x] Installation as IOS / Android app.
   - [x] Google Analytics
   - [ ] Robots (with per-page override)
