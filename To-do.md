@@ -18,6 +18,7 @@ This page lists everything that remains to be done on the prototype to match the
     - [ ] Search: Export mode
     - [ ] Detail page: inline bio / description for companies and individuals
     - [ ] Detail page: Provide links on companies / individuals / genre / ... to trigger a search with that constraint
+      - [ ] Also provide similar link on the Screenstar card date
   - [ ] Review
     - [ ] Submit: Preview
     - [ ] Submit: Authentication guard (user must be authenticated to access that page)
@@ -37,7 +38,7 @@ This page lists everything that remains to be done on the prototype to match the
 - [ ] Sitemaps
 - [ ] BBCode JS editor with buttons
 - [ ] Migrate URLs in BBCode content (For example `[url=www.atarilegend/...]` for example in news texts)
-- [ ] Mouseover effect on images to display game name (e.g. screenstar) / interviewee name, etc.
+- [x] Mouseover effect on images to display game name (e.g. screenstar) / interviewee name, etc.
 - [ ] HTML meta tags
   - [ ] Social media
   - [ ] Schema.org
