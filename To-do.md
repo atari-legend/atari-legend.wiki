@@ -40,11 +40,11 @@ This page lists everything that remains to be done on the prototype to match the
 - [ ] Migrate URLs in BBCode content (For example `[url=www.atarilegend/...]` for example in news texts)
 - [x] Mouseover effect on images to display game name (e.g. screenstar) / interviewee name, etc.
 - [ ] HTML meta tags
-  - [ ] Social media
-  - [ ] Schema.org
+  - [x] Social media
+  - [x] Schema.org
   - [ ] Title & Description
-  - [ ] Installation as IOS / Android app.
-  - [ ] Google Analytics
+  - [x] Installation as IOS / Android app.
+  - [x] Google Analytics
 - [ ] Authentication
   - [ ] "Remember me" support
   - [ ] Account email verification
