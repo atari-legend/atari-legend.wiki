@@ -45,6 +45,7 @@ This page lists everything that remains to be done on the prototype to match the
   - [ ] Title & Description
   - [x] Installation as IOS / Android app.
   - [x] Google Analytics
+  - [ ] Robots (with per-page override)
 - [ ] Authentication
   - [ ] "Remember me" support
   - [ ] Account email verification
