@@ -41,7 +41,7 @@ This page lists everything that remains to be done on the prototype to match the
 - [ ] BBCode JS editor with buttons
 - [ ] Migrate URLs in BBCode content (For example `[url=www.atarilegend/...]` for example in news texts)
 - [x] Mouseover effect on images to display game name (e.g. screenstar) / interviewee name, etc.
-- [ ] HTML meta tags
+- [x] HTML meta tags
   - [x] Social media
   - [x] Schema.org
   - [x] Page title
