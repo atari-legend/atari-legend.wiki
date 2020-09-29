@@ -55,8 +55,9 @@ This page lists everything that remains to be done on the prototype to match the
   - [ ] Password reset
 - [ ] Production build
   - [ ] Route caching
-- [ ] Laravel to investigate
+- [ ] Laravel & others to investigate
   - [ ] Upgrade to Laravel 8.x
+  - [ ] Upgrade to [Bootstrap 5 Alpha 2](https://blog.getbootstrap.com/2020/09/29/bootstrap-5-alpha-2/)
   - [ ] Model attribute casting
   - [ ] Use small Vue.js components for Ajax features?
   
