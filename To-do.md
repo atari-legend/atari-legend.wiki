@@ -13,7 +13,7 @@ This page lists everything that remains to be done on the prototype to match the
     - [x] Links to statistics tile in the game search page
     - [x] Search: A to Z index
     - [x] Search: Display boxscan icon on results, if the game has a release with boxscans (Boxscans have been moved from game to release)
-    - [ ] Search: Auto-suggest on some fields
+    - [x] Search: Auto-suggest on some fields
     - [ ] Search: Toggle between a text input and a drop-down for Publisher, Developer, Release Year, Genre
     - [ ] Search: Export mode
     - [x] Detail page: inline bio / description for companies and individuals
@@ -22,8 +22,8 @@ This page lists everything that remains to be done on the prototype to match the
   - [ ] Review
     - [ ] Submit: Preview
     - [ ] Submit: Authentication guard (user must be authenticated to access that page)
-  - [ ] Main navbar search
-    - [ ] Auto-suggest
+  - [x] Main navbar search
+    - [x] Auto-suggest
   - [ ] Links
     - [x] Image cropping for website screenshots (including on the hot links card)
     - [ ] Artisan task to check active/inactive websites
