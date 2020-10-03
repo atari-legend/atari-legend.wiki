@@ -24,9 +24,9 @@ This page lists everything that remains to be done on the prototype to match the
     - [ ] Submit: Authentication guard (user must be authenticated to access that page)
   - [x] Main navbar search
     - [x] Auto-suggest
-  - [ ] Links
+  - [x] Links
     - [x] Image cropping for website screenshots (including on the hot links card)
-    - [ ] Artisan task to check active/inactive websites
+    - [x] Artisan task to check active/inactive websites
   - [ ] About
     - [ ] Animations
     - [ ] Responsiveness
