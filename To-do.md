@@ -20,7 +20,7 @@ This page lists everything that remains to be done on the prototype to match the
     - [x] Detail page: Provide links on companies / individuals / genre / ... to trigger a search with that constraint
       - [x] Also provide similar link on the Screenstar card date
   - [ ] Review
-    - [ ] Submit: Preview
+    - [x] Submit: Preview
     - [ ] Submit: Authentication guard (user must be authenticated to access that page)
   - [x] Main navbar search
     - [x] Auto-suggest
@@ -38,7 +38,7 @@ This page lists everything that remains to be done on the prototype to match the
   - [ ] Game detail page: Company logos
 - [ ] RSS feeds
 - [ ] Sitemaps
-- [ ] BBCode JS editor with buttons
+- [x] BBCode JS editor with buttons
 - [ ] Migrate URLs in BBCode content (For example `[url=www.atarilegend/...]` for example in news texts)
 - [x] Mouseover effect on images to display game name (e.g. screenstar) / interviewee name, etc.
 - [x] HTML meta tags
