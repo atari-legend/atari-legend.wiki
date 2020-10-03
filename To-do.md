@@ -3,7 +3,7 @@
 This page lists everything that remains to be done on the prototype to match the current site functionality. It does not include future improvements and ideas, it only focuses on replicating what already exists.
 
 - [ ] Sections
-  - [ ] Responsiveness on all sections (except the home page which is already done)
+  - [x] Responsiveness on all sections (except the home page which is already done)
   - [ ] Nav
     - [x] Header with banner / logos
     - [x] Header: animated sprites
