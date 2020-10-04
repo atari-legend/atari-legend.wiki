@@ -19,9 +19,9 @@ This page lists everything that remains to be done on the prototype to match the
     - [x] Detail page: inline bio / description for companies and individuals
     - [x] Detail page: Provide links on companies / individuals / genre / ... to trigger a search with that constraint
       - [x] Also provide similar link on the Screenstar card date
-  - [ ] Review
+  - [x] Review
     - [x] Submit: Preview
-    - [ ] Submit: Authentication guard (user must be authenticated to access that page)
+    - [x] Submit: Authentication guard (user must be authenticated to access that page)
   - [x] Main navbar search
     - [x] Auto-suggest
   - [x] Links
