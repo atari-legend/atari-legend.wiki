@@ -30,8 +30,8 @@ This page lists everything that remains to be done on the prototype to match the
   - [ ] About
     - [ ] Animations
     - [ ] Responsiveness
-  - [ ] Comments
-    - [ ] Ajax editing / deletion
+  - [x] Comments
+    - [x] Ajax editing / deletion
   - [ ] Links to CPANEL
 - [ ] Lightboxes for images
   - [x] Interviews, Reviews, Articles, ...
