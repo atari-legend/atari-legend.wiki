@@ -41,7 +41,7 @@ This page lists everything that remains to be done on the prototype to match the
 - [x] BBCode JS editor with buttons
 - [ ] Migrate URLs in BBCode content (For example `[url=www.atarilegend/...]` for example in news texts)
 - [x] Mouseover effect on images to display game name (e.g. screenstar) / interviewee name, etc.
-- [ ] HTML meta tags
+- [x] HTML meta tags
   - [x] Social media
   - [x] Schema.org
   - [x] Page title
@@ -49,7 +49,7 @@ This page lists everything that remains to be done on the prototype to match the
   - [x] Installation as IOS / Android app.
   - [x] Google Analytics
   - [x] ~~Robots (with per-page override)~~ [Was not supported previously - will do as a new feature later]
-  - [ ] favicon
+  - [x] favicon
 - [ ] Authentication
   - [ ] "Remember me" support
   - [ ] Account email verification
