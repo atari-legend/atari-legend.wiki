@@ -9,7 +9,7 @@ This page lists everything that remains to be done on the prototype to match the
     - [x] Header: animated sprites
     - [ ] Menu style to mimic current site
   - [ ] Games
-    - [ ] Carousels: Thumbnails display
+    - [x] Carousels: Thumbnails display
     - [x] Links to statistics tile in the game search page
     - [x] Search: A to Z index
     - [x] Search: Display boxscan icon on results, if the game has a release with boxscans (Boxscans have been moved from game to release)
