@@ -37,7 +37,7 @@ This page lists everything that remains to be done on the prototype to match the
   - [x] Interviews, Reviews, Articles, ...
   - [ ] Game detail page: Company logos
 - [x] RSS feeds
-- [ ] Sitemaps
+- [x] Sitemaps
 - [x] BBCode JS editor with buttons
 - [ ] Migrate URLs in BBCode content (For example `[url=www.atarilegend/...]` for example in news texts)
 - [x] Mouseover effect on images to display game name (e.g. screenstar) / interviewee name, etc.
