@@ -14,7 +14,7 @@ This page lists everything that remains to be done on the prototype to match the
     - [x] Search: A to Z index
     - [x] Search: Display boxscan icon on results, if the game has a release with boxscans (Boxscans have been moved from game to release)
     - [x] Search: Auto-suggest on some fields
-    - [ ] Search: Toggle between a text input and a drop-down for Publisher, Developer, Release Year, Genre
+    - [x] Search: Toggle between a text input and a drop-down for Publisher, Developer, Release Year, Genre
     - [ ] Search: Export mode
     - [x] Detail page: inline bio / description for companies and individuals
     - [x] Detail page: Provide links on companies / individuals / genre / ... to trigger a search with that constraint
