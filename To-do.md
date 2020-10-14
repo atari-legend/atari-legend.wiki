@@ -33,9 +33,9 @@ This page lists everything that remains to be done on the prototype to match the
   - [x] Comments
     - [x] Ajax editing / deletion
   - [ ] Links to CPANEL
-- [ ] Lightboxes for images
+- [x] Lightboxes for images
   - [x] Interviews, Reviews, Articles, ...
-  - [ ] Game detail page: Company logos
+  - [x] Game detail page: Company logos
 - [x] RSS feeds
 - [x] Sitemaps
 - [x] BBCode JS editor with buttons
