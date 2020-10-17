@@ -4,18 +4,18 @@ This page lists everything that remains to be done on the prototype to match the
 
 - [ ] Sections
   - [x] Responsiveness on all sections (except the home page which is already done)
-  - [ ] Nav
+  - [x] Nav
     - [x] Header with banner / logos
     - [x] Header: animated sprites
-    - [ ] Menu style to mimic current site
-  - [ ] Games
+    - [x] Menu style to mimic current site
+  - [x] Games
     - [x] Carousels: Thumbnails display
     - [x] Links to statistics tile in the game search page
     - [x] Search: A to Z index
     - [x] Search: Display boxscan icon on results, if the game has a release with boxscans (Boxscans have been moved from game to release)
     - [x] Search: Auto-suggest on some fields
     - [x] Search: Toggle between a text input and a drop-down for Publisher, Developer, Release Year, Genre
-    - [ ] Search: Export mode
+    - [x] Search: Export mode
     - [x] Detail page: inline bio / description for companies and individuals
     - [x] Detail page: Provide links on companies / individuals / genre / ... to trigger a search with that constraint
       - [x] Also provide similar link on the Screenstar card date
