@@ -54,6 +54,8 @@ This page lists everything that remains to be done on the prototype to match the
   - [ ] "Remember me" support
   - [ ] Account email verification
   - [ ] Password reset
+  - [ ] Profile page
+  - [ ] CC license acceptance on register
 - [ ] Production build
   - [ ] Route caching
 - [ ] Laravel & others to investigate
