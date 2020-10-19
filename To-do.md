@@ -51,11 +51,12 @@ This page lists everything that remains to be done on the prototype to match the
   - [x] ~~Robots (with per-page override)~~ [Was not supported previously - will do as a new feature later]
   - [x] favicon
 - [ ] Authentication
-  - [ ] "Remember me" support
-  - [ ] Account email verification
-  - [ ] Password reset
-  - [ ] Profile page
+  - [x] "Remember me" support
+  - [x] Account email verification
+  - [x] Password reset
+  - [x] Profile page
   - [ ] CC license acceptance on register
+  - [ ] Customize account validation / password reset email templates
 - [ ] Production build
   - [ ] Route caching
 - [ ] Laravel & others to investigate
