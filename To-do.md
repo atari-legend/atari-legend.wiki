@@ -55,7 +55,7 @@ This page lists everything that remains to be done on the prototype to match the
   - [x] Account email verification
   - [x] Password reset
   - [x] Profile page
-  - [ ] Change profile picture
+  - [x] Change profile picture
   - [ ] CC license acceptance on register
   - [ ] Customize account validation / password reset email templates
 - [ ] Production build
