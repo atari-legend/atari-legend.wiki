@@ -8,7 +8,7 @@ This page lists everything that remains to be done on the prototype to match the
     - [x] Header with banner / logos
     - [x] Header: animated sprites
     - [x] Menu style to mimic current site
-  - [ ] Games
+  - [x] Games
     - [x] Carousels: Thumbnails display
     - [x] Links to statistics tile in the game search page
     - [x] Search: A to Z index
@@ -19,7 +19,7 @@ This page lists everything that remains to be done on the prototype to match the
     - [x] Detail page: inline bio / description for companies and individuals
     - [x] Detail page: Provide links on companies / individuals / genre / ... to trigger a search with that constraint
       - [x] Also provide similar link on the Screenstar card date
-    - [ ] Pixelated screenshots rendering
+    - [x] Pixelated screenshots rendering
   - [x] Review
     - [x] Submit: Preview
     - [x] Submit: Authentication guard (user must be authenticated to access that page)
