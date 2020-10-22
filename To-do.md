@@ -65,7 +65,7 @@ This page lists everything that remains to be done on the prototype to match the
   - [ ] Custom error pages
 - [ ] Laravel & others to investigate
   - [x] Upgrade to Laravel 8.x
-  - [ ] Upgrade to [Bootstrap 5 Alpha 2](https://blog.getbootstrap.com/2020/09/29/bootstrap-5-alpha-2/)
+  - [x] Upgrade to [Bootstrap 5 Alpha 2](https://blog.getbootstrap.com/2020/09/29/bootstrap-5-alpha-2/)
   - [ ] Model attribute casting
   - [ ] Use small Vue.js components for Ajax features?
   
