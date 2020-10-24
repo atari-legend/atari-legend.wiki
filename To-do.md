@@ -58,8 +58,9 @@ This page lists everything that remains to be done on the prototype to match the
   - [x] Profile page
   - [x] Change profile picture
   - [x] CC license acceptance on register
-  - [ ] Populate users join_date
+  - [x] Populate users join_date
   - [ ] Customize account validation / password reset email templates
+  - [x] Login should also log into the legacy site
 - [ ] Deployment & Production build
   - [ ] Route caching
   - [ ] Running in parallel with the legacy site
