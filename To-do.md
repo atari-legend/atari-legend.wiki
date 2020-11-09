@@ -28,12 +28,12 @@ This page lists everything that remains to be done on the prototype to match the
   - [x] Links
     - [x] Image cropping for website screenshots (including on the hot links card)
     - [x] Artisan task to check active/inactive websites
-  - [ ] About
-    - [ ] Animations
-    - [ ] Responsiveness
+  - [x] About
+    - [x] Animations
+    - [x] Responsiveness
   - [x] Comments
     - [x] Ajax editing / deletion
-  - [ ] Links to CPANEL
+  - [x] Links to CPANEL
 - [x] Lightboxes for images
   - [x] Interviews, Reviews, Articles, ...
   - [x] Game detail page: Company logos
@@ -62,9 +62,10 @@ This page lists everything that remains to be done on the prototype to match the
   - [ ] Customize account validation / password reset email templates
   - [x] Login should also log into the legacy site
 - [ ] Deployment & Production build
-  - [ ] Route caching
-  - [ ] Running in parallel with the legacy site
+  - [x] Route caching
+  - [x] Running in parallel with the legacy site
   - [ ] Custom error pages
+  - [ ] Speed optimization (assets caching, etc.)
 - [ ] Laravel & others to investigate
   - [x] Upgrade to Laravel 8.x
   - [x] Upgrade to [Bootstrap 5 Alpha 2](https://blog.getbootstrap.com/2020/09/29/bootstrap-5-alpha-2/)
