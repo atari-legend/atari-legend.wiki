@@ -66,6 +66,7 @@ This page lists everything that remains to be done on the prototype to match the
   - [x] Running in parallel with the legacy site
   - [ ] Custom error pages
   - [ ] Speed optimization (assets caching, etc.)
+  - [ ] Investigate splitting heavy JS when only used in a handful of pages (e.g. Tabulator, XLSX, ...)
 - [ ] Laravel & others to investigate
   - [x] Upgrade to Laravel 8.x
   - [x] Upgrade to [Bootstrap 5 Alpha 2](https://blog.getbootstrap.com/2020/09/29/bootstrap-5-alpha-2/)
