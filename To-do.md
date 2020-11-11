@@ -71,6 +71,7 @@ This page lists everything that remains to be done on the prototype to match the
 - [ ] Laravel & others to investigate
   - [x] Upgrade to Laravel 8.x
   - [x] Upgrade to [Bootstrap 5 Alpha 2](https://blog.getbootstrap.com/2020/09/29/bootstrap-5-alpha-2/)
+  - [x] Upgrade to [Bootstrap 5 Alpha 3](https://blog.getbootstrap.com/2020/11/11/bootstrap-5-alpha-3/)
   - [ ] Model attribute casting
   - [ ] Use small Vue.js components for Ajax features?
   - [ ] Model query scopes for unpublished news / articles / reviews...
