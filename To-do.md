@@ -64,8 +64,8 @@ This page lists everything that remains to be done on the prototype to match the
 - [ ] Deployment & Production build
   - [x] Route caching
   - [x] Running in parallel with the legacy site
-  - [ ] Custom error pages
-  - [ ] Speed optimization (assets caching, etc.)
+  - [x] Custom error pages
+  - [x] Speed optimization (assets caching, etc.)
   - [ ] Investigate splitting heavy JS when only used in a handful of pages (e.g. Tabulator, XLSX, ...)
   - [x] Redirections for legacy URLs
 - [ ] Laravel & others to investigate
