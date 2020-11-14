@@ -40,7 +40,8 @@ This page lists everything that remains to be done on the prototype to match the
 - [x] RSS feeds
 - [x] Sitemaps
 - [x] BBCode JS editor with buttons
-- [ ] Migrate URLs in BBCode content (For example `[url=www.atarilegend/...]` for example in news texts)
+- [x] Migrate URLs in BBCode content (For example `[url=www.atarilegend/...]` for example in news texts)
+- [ ] Implement new URL-agnostic BBCode tags in the old site
 - [x] Mouseover effect on images to display game name (e.g. screenstar) / interviewee name, etc.
 - [x] HTML meta tags
   - [x] Social media
