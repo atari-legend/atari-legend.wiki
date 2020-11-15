@@ -2,7 +2,7 @@
 
 This page lists everything that remains to be done on the prototype to match the current site functionality. It does not include future improvements and ideas, it only focuses on replicating what already exists.
 
-- [ ] Sections
+- [x] Sections
   - [x] Responsiveness on all sections (except the home page which is already done)
   - [x] Nav
     - [x] Header with banner / logos
@@ -41,7 +41,7 @@ This page lists everything that remains to be done on the prototype to match the
 - [x] Sitemaps
 - [x] BBCode JS editor with buttons
 - [x] Migrate URLs in BBCode content (For example `[url=www.atarilegend/...]` for example in news texts)
-- [ ] Implement new URL-agnostic BBCode tags in the old site
+- [x] Implement new URL-agnostic BBCode tags in the old site
 - [x] Mouseover effect on images to display game name (e.g. screenstar) / interviewee name, etc.
 - [x] HTML meta tags
   - [x] Social media
