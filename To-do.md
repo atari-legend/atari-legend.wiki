@@ -70,6 +70,9 @@ This page lists everything that remains to be done on the prototype to match the
   - [ ] Investigate splitting heavy JS when only used in a handful of pages (e.g. Tabulator, XLSX, ...)
   - [x] Redirections for legacy URLs
   - [ ] Avoid losing active sessions when deploying
+- [ ] Go-live
+  - [ ] robots.txt / robots tags
+  - [ ] Cpanel links to the main site
 - [ ] Laravel & others to investigate
   - [x] Upgrade to Laravel 8.x
   - [x] Upgrade to [Bootstrap 5 Alpha 2](https://blog.getbootstrap.com/2020/09/29/bootstrap-5-alpha-2/)
