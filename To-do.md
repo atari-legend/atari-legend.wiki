@@ -71,7 +71,7 @@ This page lists everything that remains to be done on the prototype to match the
   - [x] Redirections for legacy URLs
   - [x] Avoid losing active sessions when deploying
 - [ ] Go-live
-  - [ ] robots.txt / robots tags
+  - [ ] robots.txt / robots tags (Do not index search results pages for example)
   - [ ] Cpanel links to the main site
 - [ ] Laravel & others to investigate
   - [x] Upgrade to Laravel 8.x
