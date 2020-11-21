@@ -69,7 +69,7 @@ This page lists everything that remains to be done on the prototype to match the
   - [x] Speed optimization (assets caching, etc.)
   - [x] Investigate splitting heavy JS when only used in a handful of pages (e.g. Tabulator, XLSX, ...)
   - [x] Redirections for legacy URLs
-  - [ ] Avoid losing active sessions when deploying
+  - [x] Avoid losing active sessions when deploying
 - [ ] Go-live
   - [ ] robots.txt / robots tags
   - [ ] Cpanel links to the main site
