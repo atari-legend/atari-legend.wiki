@@ -67,7 +67,7 @@ This page lists everything that remains to be done on the prototype to match the
   - [x] Running in parallel with the legacy site
   - [x] Custom error pages
   - [x] Speed optimization (assets caching, etc.)
-  - [ ] Investigate splitting heavy JS when only used in a handful of pages (e.g. Tabulator, XLSX, ...)
+  - [x] Investigate splitting heavy JS when only used in a handful of pages (e.g. Tabulator, XLSX, ...)
   - [x] Redirections for legacy URLs
   - [ ] Avoid losing active sessions when deploying
 - [ ] Go-live
